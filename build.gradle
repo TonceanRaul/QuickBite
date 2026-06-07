@@ -1,0 +1,2 @@
+// Root project. Each module declares its own plugins/deps.
+// common-events is a plain Java library shared by the services.

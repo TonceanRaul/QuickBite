@@ -1,0 +1,37 @@
+{
+  "realm": "quickbite",
+  "enabled": true,
+  "accessTokenLifespan": 3600,
+  "sslRequired": "none",
+  "clients": [
+    {
+      "clientId": "quickbite-app",
+      "enabled": true,
+      "publicClient": true,
+      "directAccessGrantsEnabled": true,
+      "standardFlowEnabled": true,
+      "redirectUris": ["http://localhost:5173/*"],
+      "webOrigins": ["http://localhost:5173"],
+      "protocol": "openid-connect"
+    }
+  ],
+  "users": [
+    {
+      "username": "raul",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "raul@example.com",
+      "firstName": "Raul",
+      "lastName": "Tester",
+      "credentials": [
+        { "type": "password", "value": "password", "temporary": false }
+      ],
+      "realmRoles": ["customer"]
+    }
+  ],
+  "roles": {
+    "realm": [
+      { "name": "customer" }
+    ]
+  }
+}

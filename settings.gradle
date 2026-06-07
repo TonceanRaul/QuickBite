@@ -1,0 +1,6 @@
+rootProject.name = 'quickbite'
+include 'common-events'
+include 'order-service'
+include 'payment-service'
+include 'delivery-service'
+include 'gateway'
